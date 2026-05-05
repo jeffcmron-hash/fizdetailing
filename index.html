@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What Happens If You Never Detail Your Car? | Fiz Detailing Fresno</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --black:    #0A0A0A;
+      --dark:     #111111;
+      --card:     #181818;
+      --border:   rgba(255,255,255,0.07);
+      --gold:     #D4A843;
+      --gold2:    #F0C060;
+      --red:      #C0392B;
+      --text:     #E8E8E8;
+      --muted:    #888;
+      --radius:   14px;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      background:var(--black);color:var(--text);
+      font-family:'Inter',sans-serif;font-size:16px;line-height:1.75;
+      overflow-x:hidden;
+    }
+    ::-webkit-scrollbar{width:5px}
+    ::-webkit-scrollbar-track{background:var(--black)}
+    ::-webkit-scrollbar-thumb{background:var(--gold);border-radius:4px}
+
+    /* ── HEADER ── */
+    header{
+      position:sticky;top:0;z-index:100;
+      background:rgba(10,10,10,0.94);
+      backdrop-filter:blur(20px);
+      border-bottom:1px solid var(--border);
+    }
+    .hdr{
+      max-width:1160px;margin:0 auto;padding:0 28px;
+      height:68px;display:flex;align-items:center;justify-content:space-between;
+    }
+    .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+    .logo-ico{
+      width:36px;height:36px;background:var(--gold);border-radius:8px;
+      display:flex;align-items:center;justify-content:center;font-size:17px;
+    }
+    .logo-txt{
+      font-family:'Bebas Neue',sans-serif;font-size:1.5rem;
+      letter-spacing:2px;color:var(--text);
+    }
+    .logo-txt span{color:var(--gold)}
+    nav{display:flex;align-items:center;gap:26px}
+    nav a{
+      color:var(--muted);font-size:0.85rem;font-weight:500;
+      text-decoration:none;transition:color .2s;
+    }
+    nav a:hover{color:var(--gold)}
+    .nav-btn{
+      background:var(--gold);color:var(--black) !important;
+      padding:9px 22px;border-radius:30px;
+      font-weight:700;font-size:0.83rem;
+      transition:transform .2s,box-shadow .2s !important;
+    }
+    .nav-btn:hover{transform:translateY(-2px);box-shadow:0 6px 22px rgba(212,168,67,.4) !important}
+
+    /* ── HERO ── */
+    .hero{
+      min-height:90vh;display:flex;align-items:center;
+      padding:90px 28px 70px;position:relative;overflow:hidden;
+    }
+    .hero-bg{
+      position:absolute;inset:0;
+      background:
+        linear-gradient(135deg,rgba(212,168,67,.06) 0%,transparent 50%),
+        linear-gradient(to bottom,#0A0A0A 0%,#111 100%);
+    }
+    .hero-lines{
+      position:absolute;inset:0;
+      background-image:
+        linear-gradient(rgba(212,168,67,.04) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(212,168,67,.04) 1px,transparent 1px);
+      background-size:55px 55px;
+    }
+    .hero-glow{
+      position:absolute;top:-150px;right:-150px;
+      width:600px;height:600px;border-radius:50%;
+      background:radial-gradient(circle,rgba(212,168,67,.1),transparent 65%);
+      pointer-events:none;
+    }
+    .hero-inner{
+      position:relative;max-width:1160px;margin:0 auto;width:100%;
+      display:grid;grid-template-columns:1.15fr 0.85fr;gap:70px;align-items:center;
+    }
+
+    .hero-eyebrow{
+      display:inline-flex;align-items:center;gap:8px;
+      background:rgba(212,168,67,.1);border:1px solid rgba(212,168,67,.22);
+      border-radius:30px;padding:5px 16px;
+      font-size:0.75rem;font-weight:700;letter-spacing:1.5px;
+      text-transform:uppercase;color:var(--gold);margin-bottom:22px;
+      animation:fadeUp .5s ease both;
+    }
+    .hero-eyebrow::before{
+      content:'';width:7px;height:7px;background:var(--gold);
+      border-radius:50%;animation:pulse 1.8s ease infinite;
+    }
+
+    h1{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:clamp(3rem,6vw,5.2rem);
+      letter-spacing:2px;line-height:1.0;
+      margin-bottom:24px;
+      animation:fadeUp .5s .1s ease both;
+    }
+    h1 .accent{color:var(--gold)}
+
+    .hero-desc{
+      color:var(--muted);font-size:1.02rem;
+      max-width:510px;margin-bottom:38px;
+      animation:fadeUp .5s .2s ease both;
+    }
+    .hero-desc a{
+      color:var(--gold);text-decoration:none;
+      border-bottom:1px solid rgba(212,168,67,.35);
+      transition:border-color .2s;font-weight:600;
+    }
+    .hero-desc a:hover{border-color:var(--gold)}
+
+    .hero-ctas{
+      display:flex;gap:14px;flex-wrap:wrap;
+      animation:fadeUp .5s .3s ease both;
+    }
+    .btn-gold{
+      background:linear-gradient(135deg,var(--gold),var(--gold2));
+      color:var(--black);padding:14px 32px;border-radius:40px;
+      font-weight:800;font-size:0.92rem;text-decoration:none;
+      box-shadow:0 6px 24px rgba(212,168,67,.35);
+      transition:transform .2s,box-shadow .2s;letter-spacing:.3px;
+    }
+    .btn-gold:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(212,168,67,.5)}
+    .btn-outline{
+      background:transparent;color:var(--text);
+      padding:14px 32px;border-radius:40px;
+      font-weight:600;font-size:0.92rem;text-decoration:none;
+      border:1px solid var(--border);transition:border-color .2s,background .2s;
+    }
+    .btn-outline:hover{border-color:var(--gold);background:rgba(212,168,67,.07)}
+
+    /* Hero visual */
+    .hero-visual{animation:fadeRight .7s .2s ease both}
+    .damage-card{
+      background:var(--card);border:1px solid var(--border);
+      border-radius:22px;padding:28px;
+      box-shadow:0 30px 80px rgba(0,0,0,.7);
+      position:relative;overflow:hidden;
+    }
+    .damage-card::before{
+      content:'';position:absolute;top:0;left:0;right:0;height:2px;
+      background:linear-gradient(90deg,transparent,var(--gold),transparent);
+    }
+    .dc-title{
+      font-family:'Bebas Neue',sans-serif;font-size:1rem;
+      letter-spacing:2px;color:var(--gold);margin-bottom:20px;
+    }
+    .dc-row{
+      background:#111;border:1px solid var(--border);
+      border-radius:12px;padding:14px 16px;margin-bottom:10px;
+      display:flex;align-items:center;gap:14px;
+    }
+    .dc-ico{
+      width:40px;height:40px;border-radius:10px;
+      display:flex;align-items:center;justify-content:center;
+      font-size:18px;flex-shrink:0;
+    }
+    .dc-info{flex:1}
+    .dc-name{font-weight:700;font-size:.87rem;margin-bottom:2px}
+    .dc-sub{font-size:.73rem;color:var(--muted)}
+    .dc-badge{
+      font-size:.72rem;font-weight:700;
+      padding:3px 10px;border-radius:20px;
+    }
+    .badge-red{background:rgba(192,57,43,.18);color:#e74c3c}
+    .badge-gold{background:rgba(212,168,67,.15);color:var(--gold)}
+
+    /* ── STATS ── */
+    .stats-bar{
+      background:var(--dark);
+      border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+      padding:32px 28px;
+    }
+    .stats-inner{
+      max-width:1160px;margin:0 auto;
+      display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+    }
+    .stat{text-align:center}
+    .stat-n{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:2.6rem;color:var(--gold);letter-spacing:1px;line-height:1;
+    }
+    .stat-l{font-size:.8rem;color:var(--muted);margin-top:4px}
+
+    /* ── SECTIONS ── */
+    .sec{padding:90px 28px}
+    .sec-alt{background:var(--dark)}
+    .sec-inner{max-width:1160px;margin:0 auto}
+
+    .tag{
+      display:inline-block;font-size:.7rem;font-weight:700;
+      letter-spacing:2.5px;text-transform:uppercase;
+      color:var(--gold);margin-bottom:12px;
+    }
+    h2{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:clamp(2.2rem,4vw,3.2rem);
+      letter-spacing:1.5px;margin-bottom:16px;line-height:1.1;
+    }
+    h2 .accent{color:var(--gold)}
+    .sec-lead{color:var(--muted);max-width:560px;font-size:1rem;margin-bottom:52px}
+    h3{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:1.4rem;letter-spacing:1px;margin-bottom:10px;
+    }
+    p{margin-bottom:16px}
+
+    /* ── TWO COL ── */
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+    .prose p{color:var(--muted);font-size:.97rem}
+    .prose a{
+      color:var(--gold);text-decoration:none;
+      border-bottom:1px solid rgba(212,168,67,.3);font-weight:600;
+    }
+
+    /* ── DANGER CARDS ── */
+    .danger-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+    .d-card{
+      background:var(--card);border:1px solid var(--border);
+      border-radius:var(--radius);padding:28px;
+      transition:transform .3s,border-color .3s,box-shadow .3s;
+      position:relative;overflow:hidden;
+    }
+    .d-card::after{
+      content:'';position:absolute;top:0;left:0;right:0;height:3px;
+      background:linear-gradient(90deg,var(--red),var(--gold));
+      opacity:0;transition:opacity .3s;
+    }
+    .d-card:hover{transform:translateY(-5px);border-color:rgba(212,168,67,.3);box-shadow:0 18px 50px rgba(0,0,0,.5)}
+    .d-card:hover::after{opacity:1}
+    .d-ico{
+      width:50px;height:50px;background:rgba(212,168,67,.1);
+      border-radius:13px;display:flex;align-items:center;
+      justify-content:center;font-size:22px;margin-bottom:18px;
+    }
+    .d-card p{color:var(--muted);font-size:.92rem}
+
+    /* ── COST TABLE ── */
+    .tbl-wrap{
+      overflow-x:auto;border-radius:var(--radius);
+      border:1px solid var(--border);margin-top:16px;
+    }
+    table{width:100%;border-collapse:collapse}
+    thead{background:rgba(212,168,67,.07)}
+    th{
+      font-family:'Bebas Neue',sans-serif;font-size:.95rem;
+      letter-spacing:1.5px;text-align:left;
+      padding:16px 22px;color:var(--gold);
+      border-bottom:1px solid var(--border);
+    }
+    td{
+      padding:15px 22px;font-size:.91rem;
+      border-bottom:1px solid rgba(255,255,255,.04);
+    }
+    tr:last-child td{border-bottom:none}
+    tr:hover td{background:rgba(212,168,67,.03)}
+    .td-issue{font-weight:700;color:var(--text)}
+    .td-bad{color:#e74c3c;font-weight:600}
+    .td-good{color:#2ecc71;font-weight:600}
+
+    /* ── INTERIOR ── */
+    .int-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px}
+    .int-card{
+      background:var(--card);border:1px solid var(--border);
+      border-radius:var(--radius);padding:24px;text-align:center;
+    }
+    .int-ico{font-size:2.2rem;margin-bottom:14px}
+    .int-card h4{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:1.1rem;letter-spacing:1px;margin-bottom:8px;color:var(--gold);
+    }
+    .int-card p{color:var(--muted);font-size:.88rem}
+
+    /* ── TIP BOX ── */
+    .tip-box{
+      background:linear-gradient(135deg,rgba(212,168,67,.08),rgba(212,168,67,.04));
+      border:1px solid rgba(212,168,67,.25);
+      border-radius:var(--radius);padding:36px 40px;
+      position:relative;overflow:hidden;
+    }
+    .tip-box::before{
+      content:'💡';position:absolute;
+      right:30px;top:24px;font-size:3rem;opacity:.15;
+    }
+    .tip-box h3{color:var(--gold)}
+    .tip-box p{color:var(--muted);font-size:.97rem}
+    .tip-steps{
+      display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px;
+    }
+    .tip-step{
+      background:rgba(0,0,0,.35);border:1px solid var(--border);
+      border-radius:12px;padding:18px;
+      display:flex;align-items:flex-start;gap:14px;
+    }
+    .ts-num{
+      flex-shrink:0;width:30px;height:30px;
+      background:var(--gold);color:var(--black);
+      border-radius:50%;display:flex;align-items:center;justify-content:center;
+      font-weight:800;font-size:.82rem;
+    }
+    .ts-txt h5{font-weight:700;font-size:.9rem;margin-bottom:4px}
+    .ts-txt p{color:var(--muted);font-size:.83rem;margin-bottom:0}
+
+    /* ── RESALE ── */
+    .resale-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .rs-stat{
+      background:var(--card);border:1px solid var(--border);
+      border-radius:var(--radius);padding:30px;text-align:center;
+      margin-bottom:20px;
+    }
+    .rs-num{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:3.2rem;color:var(--gold);letter-spacing:1px;line-height:1;
+    }
+    .rs-lbl{font-size:.84rem;color:var(--muted);margin-top:4px}
+
+    /* ── CTA ── */
+    .cta-sec{background:var(--dark)}
+    .cta-box{
+      background:var(--card);border:1px solid var(--border);
+      border-radius:24px;padding:64px 52px;
+      text-align:center;position:relative;overflow:hidden;
+    }
+    .cta-box::before{
+      content:'';position:absolute;
+      top:-100px;left:50%;transform:translateX(-50%);
+      width:400px;height:400px;
+      background:radial-gradient(circle,rgba(212,168,67,.1),transparent 65%);
+      pointer-events:none;
+    }
+    .cta-box h2{margin-bottom:16px}
+    .cta-box .lead{color:var(--muted);max-width:500px;margin:0 auto 38px}
+
+    /* ── FOOTER ── */
+    footer{
+      background:#070707;border-top:1px solid var(--border);
+      padding:64px 28px 30px;
+    }
+    .ft-inner{max-width:1160px;margin:0 auto}
+    .ft-grid{
+      display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+      gap:40px;margin-bottom:50px;
+    }
+    .ft-about p{color:var(--muted);font-size:.87rem;margin-top:14px;line-height:1.75}
+    .ft-col h5{
+      font-family:'Bebas Neue',sans-serif;font-size:1rem;
+      letter-spacing:2px;margin-bottom:16px;color:var(--text);
+    }
+    .ft-col a{
+      display:block;color:var(--muted);text-decoration:none;
+      font-size:.86rem;margin-bottom:10px;transition:color .2s;
+    }
+    .ft-col a:hover{color:var(--gold)}
+    .ft-bottom{
+      border-top:1px solid rgba(255,255,255,.05);padding-top:26px;
+      display:flex;align-items:center;justify-content:space-between;
+      flex-wrap:wrap;gap:12px;
+    }
+    .ft-bottom p{color:var(--muted);font-size:.79rem;margin:0}
+    .ft-links{display:flex;gap:20px}
+    .ft-links a{color:var(--muted);font-size:.79rem;text-decoration:none;transition:color .2s}
+    .ft-links a:hover{color:var(--gold)}
+
+    /* ── DIVIDER ── */
+    .divider{
+      width:60px;height:3px;
+      background:linear-gradient(90deg,var(--gold),var(--gold2));
+      border-radius:2px;margin:20px 0 28px;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp{
+      from{opacity:0;transform:translateY(26px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    @keyframes fadeRight{
+      from{opacity:0;transform:translateX(34px)}
+      to{opacity:1;transform:translateX(0)}
+    }
+    @keyframes pulse{
+      0%,100%{opacity:1;transform:scale(1)}
+      50%{opacity:.4;transform:scale(.75)}
+    }
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:960px){
+      .hero-inner,.two-col,.resale-grid{grid-template-columns:1fr}
+      .danger-grid,.tip-steps,.int-grid{grid-template-columns:1fr}
+      .stats-inner{grid-template-columns:repeat(2,1fr)}
+      .ft-grid{grid-template-columns:1fr 1fr}
+      nav{display:none}
+      .hero-visual{display:none}
+    }
+    @media(max-width:520px){
+      .ft-grid{grid-template-columns:1fr}
+      .cta-box{padding:40px 24px}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════ HEADER ══════════ -->
+<header>
+  <div class="hdr">
+    <a href="#" class="logo">
+      <div class="logo-ico">🚗</div>
+      <span class="logo-txt">FIZ<span>DETAILING</span></span>
+    </a>
+    <nav>
+      <a href="#paint">Paint Care</a>
+      <a href="#interior">Interior</a>
+      <a href="#resale">Resale Value</a>
+      <a href="#tip">Quick Tips</a>
+      <a href="https://fresnofizdetailing.com/" target="_blank" rel="noopener" class="nav-btn">Book a Detail</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-lines"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+
+    <div>
+      <div class="hero-eyebrow">The Truth Most Drivers Ignore</div>
+      <h1>What Happens If You <span class="accent">Never Detail</span> Your Car?</h1>
+      <p class="hero-desc">
+        Most people wash their car occasionally — maybe run it through an automatic car wash — and call it clean. But detailing and washing are very different things. If you have never had your car properly detailed, the damage happening beneath the surface is likely more serious than you realize. Professionals like <a href="https://fresnofizdetailing.com/" target="_blank" rel="noopener">Fiz Detailing</a>, based in Fresno, take a systematic approach that a basic wash simply cannot replicate.
+      </p>
+      <div class="hero-ctas">
+        <a href="#paint" class="btn-gold">See the Damage</a>
+        <a href="#tip" class="btn-outline">Quick Tips</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="damage-card">
+        <div class="dc-title">⚠ NEGLECT DAMAGE TRACKER</div>
+
+        <div class="dc-row">
+          <div class="dc-ico" style="background:rgba(192,57,43,.15)">🎨</div>
+          <div class="dc-info">
+            <div class="dc-name">Clear Coat</div>
+            <div class="dc-sub">Etching from bird droppings &amp; sap</div>
+          </div>
+          <span class="dc-badge badge-red">CRITICAL</span>
+        </div>
+
+        <div class="dc-row">
+          <div class="dc-ico" style="background:rgba(212,168,67,.12)">🪑</div>
+          <div class="dc-info">
+            <div class="dc-name">Upholstery</div>
+            <div class="dc-sub">Fiber breakdown &amp; permanent stains</div>
+          </div>
+          <span class="dc-badge badge-red">HIGH RISK</span>
+        </div>
+
+        <div class="dc-row">
+          <div class="dc-ico" style="background:rgba(192,57,43,.15)">🌬️</div>
+          <div class="dc-info">
+            <div class="dc-name">Cabin Air Quality</div>
+            <div class="dc-sub">Mold, bacteria &amp; allergens</div>
+          </div>
+          <span class="dc-badge badge-red">HEALTH RISK</span>
+        </div>
+
+        <div class="dc-row">
+          <div class="dc-ico" style="background:rgba(212,168,67,.12)">💰</div>
+          <div class="dc-info">
+            <div class="dc-name">Resale Value</div>
+            <div class="dc-sub">Significant drop at negotiation</div>
+          </div>
+          <span class="dc-badge badge-gold">COSTLY</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════ STATS ══════════ -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat"><div class="stat-n">48hr</div><div class="stat-l">Bird droppings etch clear coat</div></div>
+    <div class="stat"><div class="stat-n">$1000s</div><div class="stat-l">Cost of panel respray</div></div>
+    <div class="stat"><div class="stat-n">↑ Resale</div><div class="stat-l">Detailed cars sell for more</div></div>
+    <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Preventable with regular detailing</div></div>
+  </div>
+</div>
+
+<!-- ══════════ PAINT ══════════ -->
+<section class="sec" id="paint">
+  <div class="sec-inner">
+    <span class="tag">Exterior Damage</span>
+    <h2>Your Paint is Slowly Being <span class="accent">Destroyed</span></h2>
+    <div class="divider"></div>
+    <p class="sec-lead">Car paint is not just cosmetic. It is a protective barrier between the metal body of your vehicle and everything the outside world throws at it.</p>
+
+    <div class="danger-grid">
+      <div class="d-card">
+        <div class="d-ico">☠️</div>
+        <h3>The Problem with Contaminants</h3>
+        <p>Every time you drive, your car collects industrial fallout, bird droppings, tree sap, road tar, and brake dust. These are not just dirt — they are chemically active substances that bond to your paint and, over time, eat through the clear coat.</p>
+        <p>Bird droppings are mildly acidic. Left on a car for even 48 hours in warm weather, they can etch permanently into the clear coat. Tree sap hardens and bonds to the paint surface. Once cured, removing it without professional tools causes scratching.</p>
+        <p>Detailing removes these contaminants using clay bars, chemical decontamination sprays, and careful hand techniques. A regular wash does not.</p>
+      </div>
+
+      <div class="d-card">
+        <div class="d-ico">☀️</div>
+        <h3>What Happens to Unprotected Paint</h3>
+        <p>Once the clear coat is compromised, UV rays from the sun begin to oxidize the paint underneath. You will start to see a chalky, dull appearance on the surface. At that stage, a simple wash or polish will not restore it.</p>
+        <p>You are looking at a full paint correction or, worse, a respray. Paint correction can cost several hundred dollars. A respray on a single panel can run into the thousands.</p>
+
+        <div style="background:rgba(192,57,43,.1);border:1px solid rgba(192,57,43,.2);border-radius:10px;padding:16px;margin-top:8px;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:1px;color:#e74c3c;">COST WARNING</div>
+          <div style="color:var(--muted);font-size:.88rem;">Paint correction: <strong style="color:var(--text)">$200–$800</strong> &nbsp;|&nbsp; Panel respray: <strong style="color:var(--text)">$1,000+</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ INTERIOR ══════════ -->
+<section class="sec sec-alt" id="interior">
+  <div class="sec-inner">
+    <span class="tag">Interior Damage</span>
+    <h2>The Interior Becomes a <span class="accent">Breeding Ground</span></h2>
+    <div class="divider"></div>
+    <p class="sec-lead">Most drivers focus on the outside of their car, but the interior takes just as much abuse — if not more.</p>
+
+    <div class="two-col" style="margin-bottom:48px">
+      <div class="prose">
+        <h3>Fabric &amp; Upholstery Degradation</h3>
+        <p>Cloth seats absorb sweat, food particles, spilled drinks, and skin oils over time. These substances do not just smell bad — they break down the fibers of the fabric. Stains that seem minor when they happen become permanent within days as they dry and set deep into the weave.</p>
+        <p>Leather, while more durable, dries out without conditioning. Cracked leather seats are not just an aesthetic issue. Once the surface breaks, moisture and dirt work their way into the deeper layers, and the damage spreads rapidly.</p>
+        <p>A professional interior detail includes extraction cleaning of carpets and seats, leather conditioning, and thorough cleaning of every crevice, vent, and panel.</p>
+      </div>
+      <div class="prose">
+        <h3>Air Quality Inside Your Car</h3>
+        <p>The cabin air quality in a neglected vehicle is often significantly worse than outdoor air. Dust, pet dander, mold spores from damp floor mats, and bacteria from food residue all circulate through your HVAC system every time you run the heat or air conditioning.</p>
+        <p>For anyone with allergies or respiratory sensitivities, this is a genuine health concern — not just a comfort issue.</p>
+
+        <div style="background:rgba(192,57,43,.08);border:1px solid rgba(192,57,43,.18);border-radius:12px;padding:22px;margin-top:8px;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:1.5px;color:#e74c3c;margin-bottom:8px;">🫁 HEALTH ALERT</div>
+          <p style="color:var(--muted);font-size:.88rem;margin:0">Neglected cabin air can carry mold spores, bacteria, and allergens — directly into your lungs every drive.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="int-grid">
+      <div class="int-card">
+        <div class="int-ico">🪑</div>
+        <h4>Seats &amp; Upholstery</h4>
+        <p>Deep extraction cleaning removes embedded oils, stains, and odor-causing bacteria from fabric and leather.</p>
+      </div>
+      <div class="int-card">
+        <div class="int-ico">🌀</div>
+        <h4>Carpets &amp; Floor Mats</h4>
+        <p>Damp mats breed mold. Monthly vacuuming and periodic steam cleaning prevent permanent contamination.</p>
+      </div>
+      <div class="int-card">
+        <div class="int-ico">❄️</div>
+        <h4>HVAC &amp; Vents</h4>
+        <p>Bacteria and mold in your air system circulate every time the heat or A/C runs — a hidden health hazard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ RESALE ══════════ -->
+<section class="sec" id="resale">
+  <div class="sec-inner">
+    <span class="tag">Financial Impact</span>
+    <h2>Long-Term Resale Value <span class="accent">Takes a Hit</span></h2>
+    <div class="divider"></div>
+
+    <div class="resale-grid">
+      <div class="prose">
+        <p>A car that has never been detailed tells a story to every potential buyer who looks at it. Swirl marks, oxidized paint, stained seats, and dingy plastics are red flags. Buyers interpret these as signs that the vehicle was not well-maintained overall — even if the mechanical side is perfectly fine.</p>
+        <p>That perception gap costs sellers real money at the negotiating table. Studies from various automotive valuation sources consistently show that well-maintained vehicle interiors and exteriors can command a noticeably higher resale price compared to visually neglected cars with similar mileage and mechanical condition.</p>
+        <p>If you are planning to sell or trade in within the next few years, a professional detail before listing is one of the highest return investments you can make in your vehicle.</p>
+      </div>
+      <div>
+        <div class="rs-stat">
+          <div class="rs-num">$$$</div>
+          <div class="rs-lbl">Higher selling price for detailed vehicles</div>
+        </div>
+        <div class="rs-stat" style="margin-bottom:0">
+          <div class="rs-num" style="color:#e74c3c">↓ Price</div>
+          <div class="rs-lbl">Neglected exteriors &amp; interiors lose value fast</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ RUBBER PLASTIC GLASS ══════════ -->
+<section class="sec sec-alt">
+  <div class="sec-inner">
+    <span class="tag">Often Overlooked</span>
+    <h2>Rubber, Plastic &amp; Glass <span class="accent">Don't Last Forever</span></h2>
+    <div class="divider"></div>
+
+    <div class="two-col">
+      <div class="prose">
+        <h3>Trim and Rubber Seals</h3>
+        <p>The black plastic trim around your windows, doors, and bumpers fades to grey without UV protection. Rubber door seals dry out, crack, and eventually leak. Neither of these happens overnight, but both are entirely preventable with the right products applied during a proper detail.</p>
+      </div>
+      <div class="prose">
+        <h3>Glass Contamination</h3>
+        <p>Window glass collects a film of road grime, oil, and environmental residue that most drivers stop noticing after a while. But this film reduces visibility — especially when driving into a low sun or at night in the rain. Clean, properly treated glass makes a measurable difference in driving safety.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TIP ══════════ -->
+<section class="sec" id="tip">
+  <div class="sec-inner">
+    <span class="tag">Action You Can Take Today</span>
+    <h2>One Actionable Tip to <span class="accent">Start Now</span></h2>
+    <div class="divider"></div>
+
+    <div class="tip-box">
+      <h3 style="margin-bottom:12px">If a Full Detail Isn't in Your Budget Yet</h3>
+      <p>Start with these simple habits that extend the time between professional details and keep damage from compounding.</p>
+
+      <div class="tip-steps">
+        <div class="tip-step">
+          <div class="ts-num">1</div>
+          <div class="ts-txt">
+            <h5>Spray Detailer After Every Wash</h5>
+            <p>Buy a spray detailer and a clean microfiber cloth. Do a quick wipe-down of your paint after every wash. This removes light contamination before it bonds to the surface.</p>
+          </div>
+        </div>
+        <div class="tip-step">
+          <div class="ts-num">2</div>
+          <div class="ts-txt">
+            <h5>Monthly Interior Vacuum</h5>
+            <p>A portable wet-dry vacuum used on your seats and floor mats once a month prevents the buildup of debris that becomes much harder to remove later.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ COMPARISON TABLE ══════════ -->
+<section class="sec sec-alt">
+  <div class="sec-inner">
+    <span class="tag">Side By Side</span>
+    <h2>Detailed vs <span class="accent">Never Detailed</span></h2>
+    <div class="divider"></div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Issue</th>
+            <th>Regularly Detailed</th>
+            <th>Never Detailed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="td-issue">Clear Coat</td>
+            <td class="td-good">✅ Protected &amp; intact</td>
+            <td class="td-bad">❌ Etched &amp; oxidized</td>
+          </tr>
+          <tr>
+            <td class="td-issue">Paint Appearance</td>
+            <td class="td-good">✅ Glossy &amp; vibrant</td>
+            <td class="td-bad">❌ Chalky &amp; dull</td>
+          </tr>
+          <tr>
+            <td class="td-issue">Seat Upholstery</td>
+            <td class="td-good">✅ Clean &amp; conditioned</td>
+            <td class="td-bad">❌ Stained &amp; degraded</td>
+          </tr>
+          <tr>
+            <td class="td-issue">Cabin Air Quality</td>
+            <td class="td-good">✅ Fresh &amp; bacteria-free</td>
+            <td class="td-bad">❌ Mold, dust &amp; allergens</td>
+          </tr>
+          <tr>
+            <td class="td-issue">Rubber &amp; Trim</td>
+            <td class="td-good">✅ Conditioned &amp; sealed</td>
+            <td class="td-bad">❌ Cracked &amp; faded</td>
+          </tr>
+          <tr>
+            <td class="td-issue">Glass Visibility</td>
+            <td class="td-good">✅ Crystal clear</td>
+            <td class="td-bad">❌ Grimy film reduces safety</td>
+          </tr>
+          <tr>
+            <td class="td-issue">Resale Value</td>
+            <td class="td-good">✅ Maximum return</td>
+            <td class="td-bad">❌ Significant value loss</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONCLUSION + CTA ══════════ -->
+<section class="sec cta-sec">
+  <div class="sec-inner">
+    <div class="cta-box">
+      <span class="tag">Conclusion</span>
+      <h2>Detailing is <span class="accent">Routine Maintenance</span></h2>
+      <p class="lead">
+        Skipping car detailing is not a neutral choice. Paint oxidizes, interiors degrade, resale value drops, and air quality suffers. The longer the gap between proper details, the more expensive the corrections become. Think of detailing less like a luxury and more like routine maintenance — similar to oil changes or tire rotations. The car you drive every day is a significant investment. Treating it that way simply makes financial and practical sense.
+      </p>
+      <a href="https://fresnofizdetailing.com/" target="_blank" rel="noopener" class="btn-gold" style="display:inline-block;font-size:1rem;padding:16px 44px;">Book Your Detail at Fiz Detailing</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="ft-inner">
+    <div class="ft-grid">
+      <div class="ft-about">
+        <a href="#" class="logo">
+          <div class="logo-ico">🚗</div>
+          <span class="logo-txt">FIZ<span>DETAILING</span></span>
+        </a>
+        <p>Fiz Detailing is Fresno's trusted professional car detailing team. We take a systematic approach to cleaning every surface of your vehicle — inside and out — in ways a basic wash simply cannot replicate.</p>
+      </div>
+      <div class="ft-col">
+        <h5>The Guide</h5>
+        <a href="#paint">Paint Damage</a>
+        <a href="#interior">Interior Neglect</a>
+        <a href="#resale">Resale Value</a>
+        <a href="#tip">Quick Tips</a>
+      </div>
+      <div class="ft-col">
+        <h5>Services</h5>
+        <a href="https://fresnofizdetailing.com/" target="_blank">Full Detail</a>
+        <a href="https://fresnofizdetailing.com/" target="_blank">Paint Correction</a>
+        <a href="https://fresnofizdetailing.com/" target="_blank">Interior Detail</a>
+        <a href="https://fresnofizdetailing.com/" target="_blank">Book Now</a>
+      </div>
+      <div class="ft-col">
+        <h5>Company</h5>
+        <a href="https://fresnofizdetailing.com/" target="_blank">About Us</a>
+        <a href="https://fresnofizdetailing.com/" target="_blank">Contact</a>
+        <a href="https://fresnofizdetailing.com/" target="_blank">Location</a>
+        <a href="https://fresnofizdetailing.com/" target="_blank">Reviews</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2026 Fiz Detailing, Fresno. All rights reserved.</p>
+      <div class="ft-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="https://fresnofizdetailing.com/" target="_blank">Website</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
